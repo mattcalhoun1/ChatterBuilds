@@ -173,6 +173,14 @@
     .steps, .intro { grid-template-columns: 1fr; }
   }
 </style>
+<script type="module">
+  import { analytics } from 'https://esm.sh/@heycatch/sdk@0.8.5';
+  analytics.init({
+    projectKey: 'hck_pk_DYmd5cjIOFlsi8dViLNJIA18JSgslXn8',
+    requestBatching: false,
+    install: { framework: 'web', agent: 'other' },
+  });
+</script>
 </head>
 <body>
   <div class="wrap">
@@ -217,6 +225,7 @@
             <div class="pick" data-device="Heltec v4 touch (OLDER)" data-img="images/heltec_v4_sm.png" data-manifest="heltec_v4"><img src="images/heltec_v4_sm.png" alt="Heltec touch"><span>Heltec v4 OLDER touch</span><span class="desc">Heltec's previous touchscreen kit.</span></div>
             <div class="pick" data-device="T-Deck Custom" data-img="images/tdeck_custom_sm.png" data-manifest="tdeck_custom"><img src="images/tdeck_custom_sm.png" alt="T-Deck Plus"><span>T-Deck Custom</span><span class="desc">Built by Altware or if you followed <a href="https://www.printables.com/model/1635139-blackout-comms-t-deck-off-grid-encrypted-mesh-comm">this DIY guide</a>.</span></div>
             <div class="pick" data-device="Altware Pager" data-img="images/altware_pager_sm.png" data-manifest="altware_pager"><img src="images/altware_pager_sm.png" alt="Pager"><span>Altware Pager</span><span class="desc">Altware's pocket-sized pager.</span></div>
+            <div class="pick" data-device="Altware Full Touch" data-img="images/altware_sm.png" data-manifest="altware"><img src="images/altware_sm.png" alt="Altware Full Touch"><span>Altware Full Touch</span><span class="desc">Altware's vertical touchscreen.</span></div>
             <div class="pick" data-device="Rokland T-Deck" data-img="images/tdeck_rokland_sm.png" data-manifest="tdeck_m100"><img src="images/tdeck_rokland_sm.png" alt="Rokland T-Deck"><span>Rokland Cypher M8K</span><span class="desc">Prebuilt T-Deck from Rokland.</span></div>
           </div>
         </div>
